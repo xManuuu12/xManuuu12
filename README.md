@@ -4,7 +4,7 @@
 
 ### Sobre mí
 
-Soy **Manuel Rivera**, desarrollador enfocado en construir aplicaciones web modernas y aplicaciones móviles Android con arquitectura limpia y buena experiencia de usuario.
+Soy **Manuel Garcia Rivera**, desarrollador enfocado en construir aplicaciones web modernas y aplicaciones móviles Android con arquitectura limpia y buena experiencia de usuario.
 
 - 📱 Actualmente desarrollando **[EcoQuiz](https://github.com/xManuuu12/proyecto-android)** — app Android educativa con **Kotlin, Jetpack Compose, Room (offline)** y backend REST en **Node.js + MongoDB**.
 - 🌐 Experiencia creando plataformas de gestión, APIs REST y sitios web rápidos con **TypeScript, Astro, Node.js y PHP**.
